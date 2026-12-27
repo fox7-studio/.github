@@ -1,14 +1,14 @@
 # Fox7 Studio
 
-Fox7 Studio is an independent Android game studio making small, original puzzle games with handcrafted levels, clear rules, and quiet progress.
+## What it is
+Fox7 Studio is an independent Android game studio making small, original puzzle games.
 
-## Products
+## Current release
+**Arrow Fall** — an arrow puzzle game live on Google Play, with handcrafted levels, a daily challenge, and offline play.
 
-- **Arrow Fall** — a calm daily Android puzzle game, live on [Google Play](https://play.google.com/store/apps/details?id=com.fox7.arrowfall), with offline play and a fresh challenge each day.
-- **AI Content Detector API** — a developer API on [RapidAPI](https://rapidapi.com/vaibhavchandra2007/api/ai-content-detector-ai-gpt) that returns AI/human probability scores for text, with a free plan of 500 requests/month.
+## Approach
+Small scope, clear rules, and quiet progress. Games that are easy to learn and thoughtful to play.
 
 ## Contact
-
 - Website: https://fox7.studio
 - Email: hello@fox7.studio
-- LinkedIn: https://www.linkedin.com/company/fox7-studio/
